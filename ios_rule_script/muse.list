@@ -4,9 +4,19 @@ DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,museai.com
 DOMAIN-KEYWORD,muse.ai
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,fbpigeon.com
+DOMAIN-SUFFIX,hatch.club
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,on.aws
 
 # 后端执行引擎与沙箱调度
@@ -17,7 +27,12 @@ DOMAIN-SUFFIX,metaaivm.com
 DOMAIN,agent.meta.ai
 DOMAIN,hatch.meta.ai
 DOMAIN,dev.meta.ai
-DOMAIN-SUFFIX,meta.ai
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,node.hatch.one
+
 
 # 鉴权与底层依赖
 DOMAIN-SUFFIX,accountkit.com
