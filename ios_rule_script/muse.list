@@ -1,43 +1,35 @@
-# > Muse AI Ruleset
-# 核心站点与 Web 服务
+# === 一、Muse AI 核心站点与 Web 服务 ===
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,museai.com
-DOMAIN-KEYWORD,muse.ai
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,atmeta.com
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,facebook.net
-DOMAIN-SUFFIX,instagram.com
-DOMAIN-SUFFIX,ecto1usercontent.com
-DOMAIN-SUFFIX,fbpigeon.com
 DOMAIN-SUFFIX,hatch.club
-DOMAIN-SUFFIX,llama.com
-DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,threads.com
-DOMAIN-SUFFIX,threads.net
-DOMAIN-SUFFIX,on.aws
 
-# 后端执行引擎与沙箱调度
+# === 二、后端执行引擎、沙箱调度与边缘网关 ===
 DOMAIN-SUFFIX,ecto1.ai
 DOMAIN-SUFFIX,metaaivm.com
-
-# Meta AI 基础平台与 API 网关
-DOMAIN,agent.meta.ai
-DOMAIN,hatch.meta.ai
-DOMAIN,dev.meta.ai
 DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
 DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
 DOMAIN,meta.privacy-gateway.cloudflare.com
 DOMAIN,node.hatch.one
 
+# === 三、Meta AI 与 Llama 核心域名 ===
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
 
-# 鉴权与底层依赖
+# === 四、鉴权、风控与底层依赖 ===
 DOMAIN-SUFFIX,accountkit.com
+DOMAIN-SUFFIX,fbpigeon.com
+DOMAIN-SUFFIX,on.aws
+DOMAIN-SUFFIX,rocksdb.org
 
-# > Meta / Facebook 补充核心通讯与 CDN 域名
+# === 五、Facebook / Messenger 通讯与 CDN ===
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fb.com
@@ -45,31 +37,33 @@ DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbaddins.com
 DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
 
-# > Instagram 补充核心与 CDN 域名
+# === 六、Instagram 与 Threads ===
+DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
 
-# > WhatsApp 补充通讯域名
+# === 七、WhatsApp 通讯域名 ===
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,wa.me
 
-# > Messenger 专属域名
-DOMAIN-SUFFIX,messenger.com
-DOMAIN-SUFFIX,m.me
-
-# > 其他 Meta 底层短链接及 API
+# === 八、其他 Meta 生态域名 ===
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,oculuscdn.com
-DOMAIN-SUFFIX,rocksdb.org
 
-# > Stripe 支付与风控网关
-DOMAIN-SUFFIX,stripe.com,Proxy
-DOMAIN-SUFFIX,stripe.network,Proxy
+# === 九、Stripe 支付与风控网关 ===
+# [策略写法提示] RULE-SET 中末尾的 ,Proxy 建议由主配置统一控制
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
 
-# > （可选）兜底关键字，以防某些动态生成的 API 子域名漏网
+# === 十、兜底关键字（可选） ===
+# [冗余] 已有对应主域名 DOMAIN-SUFFIX，关键词匹配可能扩大命中范围
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,whatsapp
