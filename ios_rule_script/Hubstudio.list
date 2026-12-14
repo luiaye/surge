@@ -7,7 +7,6 @@
 # DOMAIN-KEYWORD:0
 # PROCESS-NAME:4
 # TOTAL: 4
-PROCESS-NAME,/Applications/Hubstudio.app/Contents/Frameworks/Hubstudio Helper.app/Contents/MacOS/Hubstudio Helper
 PROCESS-NAME,/Applications/Hubstudio.app/Contents/MacOS/Hubstudio
 PROCESS-NAME,/Applications/Hubstudio.app/Contents/Resources/assets/sdk/envkit-net
 PROCESS-NAME,/Applications/Hubstudio.app/Contents/Resources/assets/sdk/env-kit
