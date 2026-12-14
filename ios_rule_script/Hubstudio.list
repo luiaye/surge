@@ -7,6 +7,7 @@
 # DOMAIN-KEYWORD:0
 # PROCESS-NAME:4
 # TOTAL: 4
+PROCESS-NAME,/Applications/Hubstudio.app/Contents/Resources/assets/sdk/envkit-net
 PROCESS-NAME,/Users/mentari/Library/Caches/env-kit/Core/chrome_64_152/HubStudio.app/
 PROCESS-NAME,/Users/mentari/Library/Caches/env-kit/Core/chrome_64_153/HubStudio.app/
 PROCESS-NAME,/Users/mentari/Library/Caches/env-kit/Core/chrome_64_154/HubStudio.app/
