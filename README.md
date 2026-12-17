@@ -16,6 +16,4 @@
 | `Hubstudio.list` | Hubstudio 相关域名规则 |
 | `Block-WebRTC.sgmodule` | 屏蔽 WebRTC 的 Surge 模块 |
 
-Snell 脚本不在这个仓库，见 `luiaye/snell`。
-
 自用文件，无保证。
